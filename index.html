@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>The Lolo Cafe, Nashik</title>
+    <meta
+      name="description"
+      content="Step into Nashik's hand-drawn 2D café on College Road. Vegetarian pizza, pasta, coffee and shakes, with a board game printed on every table."
+    />
+    <!-- This is a concept site. Remove this line once the café adopts it. -->
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#fbfbfa" />
+    <meta property="og:title" content="The Lolo Cafe, Nashik" />
+    <meta property="og:description" content="Step into the drawing. We kept the room black and white, so the food gets all the colour." />
+    <meta property="og:image" content="/img/og.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#menu">Skip to the menu</a>
+
+    <!-- Shared drawings -->
+    <svg width="0" height="0" class="defs" aria-hidden="true">
+      <defs>
+        <symbol id="mark" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="46.5" fill="#fff" stroke="currentColor" stroke-width="3.4" />
+          <g fill="none" stroke="currentColor" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="50" cy="50" r="38.5" />
+            <path d="M50 12v76" />
+            <path d="M50 50 22.5 23M50 50H11.6M50 50 22.5 77" />
+            <path d="M46 19c-3 3-6-1-9 1s-2 5-6 5-4 5-7 7 0 5-3 8 2 5 0 9 2 5 2 9 4 4 5 8 5 2 7 5 6-1 8 2 2 3 3 6" stroke-width="2.3" />
+            <circle cx="39" cy="31" r="3.8" />
+            <circle cx="28" cy="42" r="3.2" />
+            <circle cx="29" cy="59" r="3.6" />
+            <circle cx="40" cy="69" r="3.8" />
+            <circle cx="43" cy="43" r="2" />
+            <path d="M50 70c15-7 28-16 27-28-1-10-13-12-17-2-2-7-6-9-10-8" />
+            <path d="M50 60c10-5 19-11 18-18-1-5-6-5-8 1l-4 8" stroke-width="2.3" />
+            <path d="M58 19c11 3 20 12 23 24M59 81c9-2 16-8 20-16" stroke-width="2.3" />
+          </g>
+        </symbol>
+        <filter id="wob1" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="1" />
+          <feDisplacementMap in="SourceGraphic" scale="3.2" />
+        </filter>
+        <filter id="wob2" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="6" />
+          <feDisplacementMap in="SourceGraphic" scale="3.2" />
+        </filter>
+        <filter id="wob3" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="12" />
+          <feDisplacementMap in="SourceGraphic" scale="3.2" />
+        </filter>
+      </defs>
+    </svg>
+
+    <header class="top">
+      <a class="top__logo" href="#top" aria-label="The Lolo Cafe, back to the street">
+        <svg class="mark boil" aria-hidden="true"><use href="#mark" /></svg>
+      </a>
+      <nav class="top__nav" aria-label="Main">
+        <a href="#colour">Food</a>
+        <a href="#menu">Menu</a>
+        <a href="#games">Games</a>
+        <a href="#room" class="top__wide">The room</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <h1 class="sr-only">The Lolo Cafe, College Road, Nashik</h1>
+
+      <!-- 1. Walk in -->
+      <section class="walk" id="walk" aria-label="Walk into the café">
+        <div class="walk__stage">
+          <img class="walk__still" src="/img/room/banquette.webp" alt="Inside The Lolo Cafe: white walls and furniture outlined in black ink" />
+          <canvas class="walk__canvas" aria-hidden="true"></canvas>
+
+          <div class="cap cap--hero" data-from="-1" data-to="0.12">
+            <p class="cap__big">You’re about to walk into a drawing.</p>
+            <p class="cap__small">College Road, Nashik. Open 11 am to 10 pm, every day.</p>
+            <a class="btn" href="#walk" data-enter>Come inside</a>
+          </div>
+          <div class="cap cap--low" data-from="0.17" data-to="0.27">
+            <p class="cap__big">Mind the flowers.</p>
+          </div>
+          <div class="cap cap--right" data-from="0.36" data-to="0.5">
+            <p class="cap__big">Every arch, shelf and sofa seam is outlined in ink.</p>
+          </div>
+          <div class="cap cap--left" data-from="0.555" data-to="0.69">
+            <p class="cap__big">She’s traced from our real wall.</p>
+            <p class="cap__small">Each line follows the brushwork you’ll see over the sofa.</p>
+          </div>
+          <div class="cap cap--end" data-from="0.86" data-to="2">
+            <p class="cap__big">We kept the room black and white so the food gets all the colour.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Colour it in -->
+      <section class="colour" id="colour" data-paint>
+        <div class="colour__in wrap">
+          <div class="colour__frame" data-frame>
+            <canvas role="img" aria-label="Ink drawing you can colour in"></canvas>
+          </div>
+          <div class="colour__side">
+            <h2 class="display" data-ink>Go on, colour it&nbsp;in.</h2>
+            <p class="hint" data-hint>Move your cursor over the drawing.</p>
+            <div class="dish" aria-live="polite">
+              <div class="dish__row">
+                <h3 data-name></h3>
+                <span class="dish__price" data-price></span>
+              </div>
+              <p data-text></p>
+            </div>
+            <div class="meter">
+              <span class="meter__bar" aria-hidden="true"><i></i></span>
+              <span class="meter__n"><b data-pct>0%</b> coloured</span>
+            </div>
+            <div class="row">
+              <button type="button" class="btn" data-all>Colour it all</button>
+              <button type="button" class="btn btn--plain" data-reset>Start over</button>
+            </div>
+            <div class="picks" data-picks role="group" aria-label="Choose a dish"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. The logo, in three dimensions -->
+      <section class="halves" aria-labelledby="halves-title">
+        <div class="halves__in">
+          <h2 class="halves__title" id="halves-title">
+            <span class="halves__a">Half pizza,</span>
+            <span class="halves__b">half coffee.</span>
+          </h2>
+          <canvas class="halves__coin" role="img" aria-label="The café logo in 3D: one half pizza, the other half a latte. Drag to spin."></canvas>
+        </div>
+        <p class="halves__note">That’s our logo, and more or less our menu. <button type="button" class="link" data-spin>Give it a spin</button></p>
+      </section>
+
+      <!-- 4. Menu -->
+      <section class="menu" id="menu" data-menu>
+        <div class="wrap menu__head">
+          <h2 class="display" data-ink>Have a flick through.</h2>
+          <p>The kitchen is all vegetarian. Around ₹500 feeds two.</p>
+        </div>
+        <div class="tabs" data-tabs role="group" aria-label="Jump to a page"></div>
+        <div class="book-wrap">
+          <div class="book" data-book></div>
+        </div>
+        <div class="menu__foot wrap">
+          <div class="row row--mid">
+            <button type="button" class="btn btn--plain" data-prev aria-label="Previous page">Back</button>
+            <button type="button" class="btn" data-next aria-label="Next page">Turn the page</button>
+          </div>
+          <p class="fine">
+            Prices are from our online menu and can differ at the table. Fondue, mojitos, iced teas, fries and bakes are on the menu in store.
+            <a href="https://www.zomato.com/nashik/the-lolo-cafe-college-road/order" target="_blank" rel="noopener">Order on Zomato</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- 5. Games -->
+      <section class="games" id="games" data-game>
+        <div class="wrap games__in">
+          <div class="games__text">
+            <h2 class="display" data-ink>Every table is a&nbsp;game.</h2>
+            <p class="lead">There’s a board printed under the glass. Chess, ludo, snakes and ladders, or this one while you wait for your pizza.</p>
+            <div class="score">
+              <div><span>You</span><div class="tally" data-tx></div></div>
+              <div><span>Lolo</span><div class="tally" data-to></div></div>
+            </div>
+            <p class="status" data-status aria-live="polite">Your turn. You’re crosses.</p>
+            <button type="button" class="btn btn--plain" data-again>Clear the table</button>
+          </div>
+          <div class="table-area">
+            <div class="ttt" data-table>
+              <svg class="ttt__art" viewBox="0 0 600 600" aria-hidden="true">
+                <g data-art></g>
+                <g class="ttt__name">
+                  <text x="300" y="546" text-anchor="middle">THE LOLO CAFE</text>
+                  <text x="300" y="546" text-anchor="middle" transform="rotate(180 300 300)">THE LOLO CAFE</text>
+                </g>
+                <g class="ttt__xo">
+                  <text x="300" y="0" text-anchor="middle" transform="translate(72 0) rotate(-90 0 300) translate(-300 300)">XOXOXOXOXO</text>
+                  <text x="300" y="0" text-anchor="middle" transform="translate(528 0) rotate(90 0 300) translate(-300 300)">XOXOXOXOXO</text>
+                </g>
+                <g class="ttt__lines">
+                  <path d="M240 128c7-6 14-4 15 4 4 100 12 210 20 332 1 9-5 9-7 1-13-100-22-230-28-337Z" />
+                  <path d="M354 126c12 90 30 190 46 270 4 26 8 50 3 78-3 8-8 4-9-4-12-110-30-230-40-344Z" />
+                  <path d="M126 250c110-14 230-20 340-26 10 0 12 11 2 14-110 8-230 12-342 12Z" />
+                  <path d="M130 372c30-12 60-8 100-12 80-4 160-10 248-10 6 1 5 4-1 5-90 8-170 14-250 22-34 4-66 8-92 4-9-2-12-6-5-9Z" />
+                </g>
+              </svg>
+              <div class="ttt__grid" data-grid role="group" aria-label="Noughts and crosses board"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. The real room -->
+      <section class="room" id="room">
+        <div class="wrap room__head">
+          <h2 class="display" data-ink>Now the real thing.</h2>
+          <p class="lead room__hint">No, it isn’t a filter. The room really looks like this. <span class="if-hover">Hover to ink a photo, click to ink it all.</span><span class="if-touch">Tap a photo to ink it over.</span></p>
+        </div>
+        <div class="arches" data-arches tabindex="0" role="region" aria-label="Photos of the café"></div>
+      </section>
+
+      <!-- 7. Word of mouth -->
+      <section class="talk" id="talk">
+        <div class="wrap talk__in">
+          <div class="talk__score">
+            <p class="talk__num">4.3</p>
+            <p>out of 5, from 252 Google reviews</p>
+            <blockquote>
+              <p>“Safe and peaceful space for solo dates or work.”</p>
+              <cite>Adhishree V, on Google</cite>
+            </blockquote>
+          </div>
+          <div class="talk__chart">
+            <h2 class="display display--s" data-ink>What people bring up</h2>
+            <ul class="strokes" data-topics></ul>
+            <p class="fine">Number of Google reviews that mention each one, December 2026.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Next door -->
+      <section class="bakery" id="bakery">
+        <svg class="swags" aria-hidden="true"></svg>
+        <div class="wrap bakery__in">
+          <div class="bakery__text">
+            <p class="bakery__from">From the house of</p>
+            <h2 class="neon">Fresh-up <span>Bakery</span></h2>
+            <p class="lead">Our sister shop is next door, and very pink. Cakes, pastries and fresh bakes come from there. Look out for bombolini and Biscoff cheesecake.</p>
+          </div>
+          <figure class="bakery__photo">
+            <img src="/img/room/facade.webp" width="1600" height="1133" loading="lazy" alt="Fresh-Up Bakery glowing pink beside The Lolo Cafe at dusk, under strings of fairy lights" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- 9. Visit -->
+      <section class="visit" id="visit">
+        <div class="wrap visit__in">
+          <div class="visit__text">
+            <p class="open" data-open></p>
+            <h2 class="display" data-ink>Come on over.</h2>
+            <address>
+              Solitair Building, K.N. Patil Lane,<br />
+              opposite City Union Bank, off College Road,<br />
+              Nashik 422005
+            </address>
+            <p>Every day, 11 am to 10 pm. Two-wheelers park right out front. Car spaces are limited.</p>
+            <div class="row">
+              <a class="btn" data-link="maps" target="_blank" rel="noopener">Get directions</a>
+              <a class="btn btn--plain" data-link="book" target="_blank" rel="noopener">Book a table</a>
+            </div>
+            <ul class="ways">
+              <li><a data-tel></a></li>
+              <li><a data-link="instagram" target="_blank" rel="noopener">@the.lolocafe</a></li>
+              <li><a data-link="zomato" target="_blank" rel="noopener">Order on Zomato</a></li>
+            </ul>
+          </div>
+          <a class="map" data-link="maps" target="_blank" rel="noopener" aria-label="Sketch map. The café is just south of Vidya Vikas Circle, between Gangapur Road and College Road. Opens Google Maps.">
+            <svg viewBox="0 0 560 520" aria-hidden="true" data-map>
+              <g class="map__fill">
+                <path d="M392 70c26-18 56-6 60 20 6 30-26 46-52 36-28-10-34-40-8-56Z" />
+                <path d="M470 284h62v46h-62zM44 300h70v54H44zM36 172h62v54H36z" />
+              </g>
+              <g class="map__roads">
+                <path d="M-10 78C90 96 170 118 236 140 340 172 450 200 580 232" />
+                <path d="M-10 108C80 124 160 148 222 166 330 200 450 232 580 264" />
+                <path d="M252-10C246 40 240 90 236 140" />
+                <path d="M222-10C216 40 210 80 204 130" />
+                <path d="M222 166C206 250 188 330 170 404" />
+                <path d="M250 174C236 250 218 330 200 412" />
+                <path d="M-10 356C50 372 110 390 170 404M200 412C320 438 450 466 580 490" />
+                <path d="M-10 386C60 404 110 418 164 430M194 438C320 466 450 494 570 520" />
+                <path d="M164 430c-6 30-12 62-20 100M194 438c-6 30-12 60-18 92" />
+                <path d="M222 300C330 330 450 356 580 384" />
+                <path d="M218 320C330 350 450 378 580 406" />
+              </g>
+              <g class="map__names">
+                <text transform="translate(372 208) rotate(16)">Gangapur Road</text>
+                <text transform="translate(318 458) rotate(12.5)">College Road</text>
+                <text transform="translate(330 318) rotate(13)">Patil Lane</text>
+                <text x="22" y="62">Vidya Vikas Circle</text>
+              </g>
+              <path class="map__arrow" d="M128 74c26 8 52 26 76 60m-4-22 5 24-24-4" />
+              <circle class="map__circle" cx="229" cy="152" r="13" />
+              <g class="map__pin">
+                <path d="M208 296C178 262 165 242 165 219a43 43 0 0 1 86 0c0 23-13 43-43 77Z" />
+                <use href="#mark" x="176" y="187" width="64" height="64" />
+              </g>
+              <text class="map__here" x="268" y="252">We’re here</text>
+              <text class="map__scale" x="30" y="506">Not to scale. Tap for the real map.</text>
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot__big" aria-hidden="true">
+        <span lang="mr">दि लोलो कॅफे</span>
+      </div>
+      <div class="foot__in wrap">
+        <p>The Lolo Cafe, Nashik</p>
+        <p class="fine">
+          Concept website, not the café’s official site. Photos are from the café’s Zomato and Google listings and belong to the café and the people who took them, including Pranavrs7 (mint and lemon cooler).
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
